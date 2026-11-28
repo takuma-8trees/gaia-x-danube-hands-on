@@ -2,6 +2,8 @@
 
 [Loireハンズオン](https://github.com/takuma-8trees/gaia-x-loire-hands-on/tree/dae19c8)を土台に、Dispatcher対応の公式WizardとDispatcherを接続するラボです。記事は含めません。Meta-Registryはサービスとして配置しません。
 
+2026-11-28、WSL Ubuntu 24.04 / ARM64でAPI正常・異常系、Wizard一貫操作、ダウンロード署名検証を確認済みです。新規cloneでも起動・API試験を再確認しました。[検証記録](docs/verification.md)
+
 ## Tech Stack
 
 ```mermaid
