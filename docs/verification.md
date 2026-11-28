@@ -17,6 +17,7 @@
 3. setupによる鍵・証明書・DID・署名済みVP生成、Compose設定検査。
 4. npm ciとTypeScriptビルド：Basic Functions、Basic Compliance、Dispatcherの3つとも成功。Dockerイメージ作成まで完了。
 5. 生成処理の単体試験：VC/VP署名、改ざん拒否、DID内JWKと証明書の公開鍵一致、TLS SAN、秘密鍵の再利用、架空の組織名・番号への置換。
+6. 配布リポジトリを別ディレクトリへ新規cloneし、Windows側で`run/setup.py`による公式4ソース取得とパッチ適用、`run/test_fixtures.py`の成功を再確認。Docker起動を含むREADME全手順の完走ではない。
 
 ## 未完了
 
