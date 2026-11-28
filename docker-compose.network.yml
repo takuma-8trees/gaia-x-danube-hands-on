@@ -1,6 +1,0 @@
-# Optional override when Docker's automatic address pools are exhausted.
-networks:
-  default:
-    ipam:
-      config:
-        - subnet: ${LAB_SUBNET:?Set LAB_SUBNET to an unused CIDR}

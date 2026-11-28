@@ -1,10 +1,6 @@
 #!/bin/sh
 set -eu
 cd "$(dirname "$0")/.."
-test -s .lab/private/compliance.key || { echo 'Run sh run/setup.sh first' >&2; exit 1; }
-export LAB_PRIVATE_KEY="$(cat .lab/private/compliance.key)"
-export LAB_CERTIFICATE="$(cat .lab/private/compliance.crt)"
-if [ -n "${LAB_SUBNET:-}" ]; then
-  exec docker compose -f docker-compose.yml -f docker-compose.network.yml "$@"
-fi
-exec docker compose -f docker-compose.yml "$@"
+test -s .runtime/compose.json || { echo 'Run sh run/setup.sh first' >&2; exit 1; }
+lab_project=$(.venv/bin/python -c "import json; print(json.load(open('.runtime/compose.json'))['name'])")
+exec docker compose --project-name "$lab_project" -f docker-compose.yml "$@"
