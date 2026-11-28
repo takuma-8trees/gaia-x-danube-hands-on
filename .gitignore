@@ -1,0 +1,9 @@
+/src/upstream/
+/.lab/
+/.venv/
+**/__pycache__/
+*.pyc
+.env
+*.key
+*.pem
+node_modules/
